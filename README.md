@@ -20,13 +20,13 @@ A **blueprint** is a single YAML file that bundles tools, workflows, and OAuth p
 Point `factorly blueprint install` at the YAML file in this repo using GitHub shorthand:
 
 ```bash
-factorly blueprint install github.com/factorly-dev/factorly-blueprints/gmail.yaml
+factorly blueprint install github.com/factorly-dev/factorly-blueprints/example/gmail.yaml
 ```
 
 Pin a tag, branch, or commit:
 
 ```bash
-factorly blueprint install github.com/factorly-dev/factorly-blueprints@v1.0.0/gmail.yaml
+factorly blueprint install github.com/factorly-dev/factorly-blueprints@v1.0.0/example/gmail.yaml
 ```
 
 The install flow validates the YAML, prompts for any required vault keys (API tokens, OAuth client IDs/secrets), and writes the blueprint to `.factorly/blueprints/<name>.yaml`. For OAuth blueprints like Gmail, follow up with `factorly auth login <name>` to complete the consent flow.

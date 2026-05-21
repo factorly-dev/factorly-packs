@@ -35,3 +35,7 @@ The install flow validates the YAML, prompts for any required vault keys (API to
 
 - [Full blueprints documentation](https://github.com/factorly-dev/factorly/blob/main/docs/blueprints.md) — bundled blueprints, authoring your own, OAuth setup, oversight rules, CLI reference
 - [Factorly](https://github.com/factorly-dev/factorly) — the main repo
+
+## License
+
+Blueprints in this repo are licensed under the [MIT](LICENSE) license, separately from `factorly`. 
